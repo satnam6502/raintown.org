@@ -34,7 +34,7 @@ Feeds six hungry people, serve with basmati rice.
 ## Recipe 
 1. Heat the 4 tablespoons of oil in a large pot under medium high heat.
 2. Hand chop the onions into small squares.
-3. Add the pureed onions and mix with oil.
+3. Add the chopped onions and mix with oil.
 4. Add ½ a teaspoon of salt and mix.
 5. Cook the onions for about five minutes. You want most of the water to evaporate from the onions and when you stir them they should come together and form a ball.
 6. While the onions are cooking, blitz the ginger, garlic and green chilies in a food processor.
