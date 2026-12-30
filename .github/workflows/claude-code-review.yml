@@ -49,6 +49,10 @@ jobs:
             - Accessibility basics (missing alt text, heading order)
             - Typos and factual inconsistencies in prose
 
+            Before writing any comment, read
+            .claude/skills/github-review-style/SKILL.md and follow it for wording.
+            Do not suggest rewording the author's prose for style.
+
             Be concise. Only raise issues you are confident about. Use inline
             comments (mcp__github_inline_comment__create_inline_comment) for
             specific lines, and `gh pr comment` for a short overall summary.
