@@ -45,5 +45,5 @@ Based on the recipe from [The Bombay Brasserie Cookbook](https://www.amazon.co.u
 9. Stir in tomatoes. 
 10. Pour tempering over lentils and stir.
 11. Taste for salt, adding more if required.
-12. Mix in coriander leaves. Garish with a few dried red chilies.
+12. Mix in coriander leaves. Garnish with a few dried red chilies.
 13. Serve with basmati rice, or a good chunk of crusty white bread.

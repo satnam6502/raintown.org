@@ -3,12 +3,12 @@ layout: personal
 ---
 # Saag
 
-* 1.2kg of greens e.g. baby spinach leaves, broccoli rabe, brussels sprouts, mustard greens and a fistfull of cilantro. Fresh methi (fenugreek leaves) if possible, some dried otherwise. Buy whatever is cheap and in season.
+* 1.2kg of greens e.g. baby spinach leaves, broccoli rabe, brussels sprouts, mustard greens and a fistful of cilantro. Fresh methi (fenugreek leaves) if possible, some dried otherwise. Buy whatever is cheap and in season.
 * 20g sea salt (or 40g of Kosher salt).
 * 25g Thai green chilies (or more to taste), or use 50g of serrano chillies. Remove seeds if you want to temper heat.
 * 100g of ginger, peeled and minced that goes in early into the pot.
 * 50g of garlic peeled and minced that goes in early into the pot.
-* 80g cornflower (poletna, masa).
+* 80g cornflour (polenta, masa).
 * Vegetable oil for frying turka, or ghee or butter (but not olive oil).
 * 75g of ginger peeled and minced that is cooked at the end for the turka.
 * 30g of garlic peeled and minced for the turka at the end.
@@ -24,7 +24,7 @@ layout: personal
 8. Add 400ml of hot water to the saag.
 9. Cook until the water has been absorbed.
 10. Now make the turka. Use enough vegetable oil or ghee to cover the base of a frying pan.
-11. Fry the 75g of ginger and 30g or garlic until their armona is evident.
+11. Fry the 75g of ginger and 30g of garlic until their aroma is evident.
 12. Add onion and cook until soft, adding a bit more oil if required.
 13. When the water has been fully absorbed into the saag add the onion and ginger and garlic mixture to the pot and mix. Check for salt.
 14. Enjoy with rice or make some maki di roti. I like to drop a few chunks of salted butter into the saag which slowly melt as I eat.

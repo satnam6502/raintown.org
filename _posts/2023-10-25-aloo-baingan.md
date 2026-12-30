@@ -20,8 +20,8 @@ For 4 people.
 * 1 teaspoon ground cumin seeds
 * 1 teaspoon ground coriander seeds
 * ½ tsp red chili powder
-* ½ turmeric
-* ½ ground black pepper
+* ½ teaspoon turmeric
+* ½ teaspoon ground black pepper
 * 2 teaspoons of salt
 * 1 onion
 * 6 garlic cloves, peeled, crushed

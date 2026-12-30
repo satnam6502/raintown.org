@@ -21,7 +21,7 @@ It started with a small cocktail.
 ![nibble 4](/images/cb-nibble4.jpg)
 
 ### West coast crab, raw orkney scallop, dashi, hazelnut
-![crab scallop hazelbut](/images/crab-scallop-hazelnut.jpg)
+![crab scallop hazelnut](/images/crab-scallop-hazelnut.jpg)
 
 ### Loch fyne mackerel, golden beetroot, horseradish
 ![mackerel beetroot](/images/mackerel-beetroot.jpg)

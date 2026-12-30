@@ -5,7 +5,7 @@ layout: personal
 Sometimes I get asked for suggestions for things to do and see in Glasgow. Rather than attempting to produce an exhaustive list of things to do I've focused on a few things that I like and I expect you can easily Google the other top tourist attractions.
 
 ## Restaurants
-Distincitve posh restaurants you need to book in advance.
+Distinctive posh restaurants you need to book in advance.
 * [The Ubiquitous Chip](https://www.ubiquitouschip.co.uk/) serves excellent dishes with a focus on the best Scottish ingredients. Do order their haggis starter.
 * [Cail Bruich](https://www.cailbruich.co.uk/), currently has a Michelin star, you should take the tasting menu with wine pairing. They have a vegetarian tasting menu and can cater for pescatarians. You will need to book a month or more in advance.
 
@@ -14,7 +14,7 @@ Indian restaurants in the UK have a distinctive and interesting take on Indian f
 * [Ashoka Ashton Lane](https://ashokarestaurants.com/ashoka-ashton-lane/). Order pakora, garlic naan bread and the lamb sharab masti.
 * [Mother India](https://www.motherindia.co.uk/mother-india/). Good fallback plan if you can't get into an Ashoka.
 
-The UK has the same kind of posh restaurants that you can find anywhere else in the world, but a unique aspect of the UK is that it also has pubs with a great atmosphere which server fantastic food. I strongly recommend trying a few since this is not something you can experience in any other country. For Glasgow I propose:
+The UK has the same kind of posh restaurants that you can find anywhere else in the world, but a unique aspect of the UK is that it also has pubs with a great atmosphere which serve fantastic food. I strongly recommend trying a few since this is not something you can experience in any other country. For Glasgow I propose:
 * [The Finnieston](https://www.thefinniestonbar.com/) Great seafood which you can wash down with a bottle of Picpoul de Pinet. Do order lots of oysters. I love their gluten free fish and chips.
 
 Some great informal restaurants:
@@ -35,7 +35,7 @@ Low key bars with plenty of locals.
 * [Mackintosh House](https://www.gla.ac.uk/hunterian/visit/)
 * [Riverside Museum](https://www.glasgowlife.org.uk/museums/venues/riverside-museum)
 * [The Burrell Collection](https://burrellcollection.com/)
-* [Pollock House](https://www.nts.org.uk/visit/places/pollok-house)
+* [Pollok House](https://www.nts.org.uk/visit/places/pollok-house)
 * [The Finnieston Crane](https://bigcranco.co.uk/)
 
 ## Walks
