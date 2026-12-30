@@ -8,6 +8,7 @@ exclude:
   - Makefile
   - push.sh
   - README.md
+  - CLAUDE.md
   - vendor
   - Gemfile
   - Gemfile.lock
